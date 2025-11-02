@@ -3,7 +3,7 @@ div {
     margin : auto;
     background : lightblue;
     padding : 10px;
-    border-radius : 30px;
+    border-radius : 50px;
     border : 1px solid brown;
     opacity: 80%;
 }
